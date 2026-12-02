@@ -4,6 +4,7 @@ if(document.getElementById('portal-nav-trigger'))return;
 const HOME=window.location.origin+'/';
 const sources=[{repo:'timeplan',label:'Min Timeplan',base:HOME+'timeplan/'},{repo:'matematikk',label:'Matematikk',base:HOME+'matematikk/'},{repo:'naturfag',label:'Naturfag',base:HOME+'naturfag/'},{repo:'q',label:'Spill',base:HOME+'q/'}];
 const css=document.createElement('style');css.textContent=`
+#portal-nav-trigger,#portal-nav-panel,#portal-about-dialog{caret-color:transparent!important;user-select:none!important;-webkit-user-select:none!important}
 #portal-nav-trigger{position:absolute!important;z-index:2147483000!important;width:40px!important;height:40px!important;border:0!important;border-radius:10px!important;background:rgba(255,255,255,.85)!important;color:#14283c!important;font:700 20px system-ui,sans-serif!important;box-shadow:0 6px 18px #0002!important;cursor:pointer!important;line-height:1!important;padding:0!important}
 #portal-nav-trigger:focus-visible,#portal-nav-panel a:focus-visible,#portal-nav-panel button:focus-visible{outline:3px solid #4a90e2;outline-offset:2px}
 #portal-nav-shade{position:fixed!important;inset:0!important;background:#08152588!important;z-index:2147483001!important}
@@ -36,7 +37,7 @@ body.portal-nav-open{overflow:hidden!important}
 #portal-about-card .portal-about-close{width:40px!important;height:40px!important;flex:none!important;border:0!important;border-radius:10px!important;background:#e4eaf2!important;color:#17283c!important;font:700 24px system-ui,sans-serif!important;cursor:pointer!important}
 #portal-about-card .portal-about-text{white-space:pre-wrap!important;overflow-wrap:anywhere!important;margin:0!important;font:inherit!important}
 `;document.head.append(css);
-const trigger=document.createElement('button');trigger.id='portal-nav-trigger';trigger.type='button';trigger.textContent='☰';trigger.setAttribute('aria-label','Åpne programmeny');trigger.setAttribute('aria-expanded','false');document.body.append(trigger);
+const trigger=document.createElement('button');trigger.id='portal-nav-trigger';trigger.type='button';trigger.textContent='☰';trigger.setAttribute('contenteditable','false');trigger.setAttribute('aria-label','Åpne programmeny');trigger.setAttribute('aria-expanded','false');document.body.append(trigger);
 function placeTrigger(){const header=document.querySelector('main > header, main header.top, .shell > header');if(header){const r=header.getBoundingClientRect();trigger.style.top=(window.scrollY+r.top+10)+'px';trigger.style.left=(window.scrollX+r.right-50)+'px';trigger.style.right='auto'}else{trigger.style.top='16px';trigger.style.right='16px';trigger.style.left='auto'}}
 window.addEventListener('resize',placeTrigger);placeTrigger();
 let shade,panel,loaded=false;
