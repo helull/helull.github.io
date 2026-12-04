@@ -45,7 +45,7 @@ function name(s){const n=s.replace(/\.html?$/i,'').replace(/[_-]+/g,' ');const c
 function link(label,url){const a=document.createElement('a');a.textContent=label;a.href=url;return a}
 function details(label,url){const d=document.createElement('details'),s=document.createElement('summary'),c=document.createElement('div');s.textContent=label;c.className='portal-children';d.append(s,c);if(url)c.append(link('Åpne oversikt →',url));return {d,c}}
 function build(files,source){const {d,c}=details(source.label,source.base);d.classList.add(source.repo==='matematikk'?'portal-math':source.repo==='q'?'portal-games':'portal-schedule');const dirs=new Set(),html=[];
-for(const f of files){if(f.type!=='blob')continue;const p=f.path;if(p.includes('/')){const parts=p.split('/');for(let i=1;i<parts.length;i++)dirs.add(parts.slice(0,i).join('/'))}
+for(const f of files){if(f.type!=='blob')continue;const p=f.path;if(source.repo==='timeplan'&&(p==='privat'||p.startsWith('privat/')))continue;if(p.includes('/')){const parts=p.split('/');for(let i=1;i<parts.length;i++)dirs.add(parts.slice(0,i).join('/'))}
 if(/\.html?$/i.test(p)&&!/(^|\/)(index|.*backup|.*bak|admin|ajour|trekantdesktop|trekanttavle)\.html?$/i.test(p))html.push(p)}
 const children=new Map();for(const path of dirs){const parent=path.includes('/')?path.slice(0,path.lastIndexOf('/')):'';if(!children.has(parent))children.set(parent,[]);children.get(parent).push(path)}
 const filesAt=new Map();for(const path of html){const parent=path.includes('/')?path.slice(0,path.lastIndexOf('/')):'';if(!filesAt.has(parent))filesAt.set(parent,[]);filesAt.get(parent).push(path)}
