@@ -1,5 +1,5 @@
 import {iconButton} from './hds-icons.js';
-/* HDS 1.0 — opt-in UI helpers */
+/* HDS 1.1 — opt-in UI helpers */
 export function menuToggle(button,panel){button.classList.add('hds-menu-toggle');const set=open=>{button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Lukk meny':'Åpne meny');panel.hidden=!open};set(false);const click=()=>set(panel.hidden);const key=e=>{if(e.key==='Escape'&&!panel.hidden){set(false);button.focus()}};button.addEventListener('click',click);document.addEventListener('keydown',key);return {close:()=>set(false),destroy(){set(false);button.removeEventListener('click',click);document.removeEventListener('keydown',key)}}}
 export function modal({title,body,actions=[],nested=false,rotate=false}={}){
  const d=document.createElement('dialog');d.className='hds-dialog'+(rotate?' hds-dialog--rotate':'');d.dataset.nested=String(nested||!!document.querySelector('dialog[open]'));d.setAttribute('aria-label',title||'Dialog');
@@ -10,7 +10,7 @@ export function modal({title,body,actions=[],nested=false,rotate=false}={}){
  if(actions.length){const row=document.createElement('div');row.className='hds-actions';for(const a of actions){const b=document.createElement('button');b.type='button';b.className='hds-button hds-button--'+(a.primary?'primary':'secondary');b.textContent=a.label;b.onclick=()=>finish(a.value);row.append(b)}d.append(row)}
  const previous=document.activeElement;const result=new Promise(resolve=>d.addEventListener('close',()=>{d.remove();if(previous?.isConnected)previous.focus();resolve(value)},{once:true}));document.body.append(d);d.showModal();return {element:d,result,close:()=>finish(null)};
 }
-export async function confirmAction({title,body,label='Bekreft',nested=false}){return (await modal({title,body,nested,actions:[{label:'Avbryt',value:false},{label,value:true,primary:true}]}).result)===true}
+export async function confirmAction({title,body,label='Bekreft',nested=false}){return (await modal({title,body,nested,actions:[{label,value:true,primary:true}]}).result)===true}
 export async function requireLandscape({nested=false,signal}={}){
  if(signal?.aborted)return false;const mq=matchMedia('(orientation: landscape)');if(mq.matches)return true;
  const prompt=modal({title:'Snu telefonen!',rotate:true,nested});let ready=false;
