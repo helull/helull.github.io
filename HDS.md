@@ -67,3 +67,6 @@ Felleskomponenter: hds.css, hds-icons.js, hds-ui.js; innføres gradvis.
 
 ### Reversibel hovedmenyanimasjon
 Overgangen mellom to vannrette streker og kryss skal animeres begge veier over 450 ms, med samme sentrum. Menyknappen skal ikke flyttes eller erstattes før lukkeanimasjonen er ferdig. Ved redusert bevegelse kan overgangen være umiddelbar. Vanlige modalkryss omfattes ikke.
+
+### Regelkort: eksempler fremfor teori
+Regelkort skal prioritere korte, konkrete, gjennomregnede eksempler med relevante figurer og nødvendige formler. Unngå gjentatte «Husk»-overskrifter og omfattende teoritekst. Eksemplene skal vise fremgangsmåten eleven trenger i aktuelt tema og nivå. Bevar nødvendige faglige forbehold. Utform oppgavevisningen for hele oppgavens livsløp, inkludert svar og tilbakemelding, med minst mulig scrolling på PC og telefon.
