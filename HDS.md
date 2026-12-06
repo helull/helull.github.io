@@ -9,6 +9,8 @@ Hovedmeny: to horisontale streker som blir X på 450 ms, samme knapp og posisjon
 
 Hovedmenyen følger prinsippet felles struktur, lokal fargeidentitet: Overskriftsfeltet i Programoversikt arver den lokale sidens hovedoverskriftsbakgrunn, helt ut til kantene. Overskrift og animert menykryss er hvite på mørk bakgrunn. Menyknappen er transparent og uten ramme, i samme posisjon gjennom animasjonen. Menyinnholdet beholder lys nøytral bakgrunn og menypunktenes egne farger.
 
+Menyknappen forankres direkte i overskriftsfeltet, uten måling av bredde ved oppstart. Klikkflaten er 44 × 44 px, 6 px fra høyre kant og 8 px fra toppen. Regelkortets klikkflate ligger umiddelbart til venstre, med 44 px mellom sentrene og samme høyde. Introduksjonsanimasjonen skal ikke flytte ikonene. Ved åpning beholdes menyknappens skjermposisjon.
+
 ## Farger
 - Lys funksjonsknapp: #eaf1ff
 - Funksjonsblå: #1d4ed8
