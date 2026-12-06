@@ -7,6 +7,8 @@ Intuitiv bruk, få klikk, visuell ro, relevant informasjon, rask oppstart og res
 ## Ikoner og menyer
 Hovedmeny: to horisontale streker som blir X på 450 ms, samme knapp og posisjon. Animer bare når åpne/lukkeikon er på samme sted. Modal: statisk X øverst til høyre, to sentrerte 22 px streker rotert ±45°, 2 px tykkelse, avrundede ender. På lys flate: blått kryss #1d4ed8, lyseblå bakgrunn #eaf1ff, 1,5 px ramme #315b96, hjørneradius 10 px, ingen skygge. På mørk flate: hvitt kryss med tilpasset kontrast. Animerte menyknapper har transparent bakgrunn og ingen ramme i begge tilstander. P/S beholder sine rammer; øvrige funksjonsknapper får ikke ny ramme. Normal klikkflate minst 44 × 44 px. Refresh: SVG viewBox 0 0 24 24, path M20 4v6h-6M20 10a8 8 0 1 0 .1 5, currentColor. Innstillinger: spaker, grønne ved aktiv lærerinnlogging. Blyant for redigering, studentlue med initialer for personlig lærervisning, pluss for nytt innhold, infoikon for forklaring. Kompakte quickmenyer, korte tekster, sjeldne funksjoner under spakene, ingen dupliserte knapper. Refresh inne i timeplanens quickmeny.
 
+Hovedmenyen følger prinsippet felles struktur, lokal fargeidentitet: Overskriftsfeltet i Programoversikt arver den lokale sidens hovedoverskriftsbakgrunn, helt ut til kantene. Overskrift og animert menykryss er hvite på mørk bakgrunn. Menyknappen er transparent og uten ramme, i samme posisjon gjennom animasjonen. Menyinnholdet beholder lys nøytral bakgrunn og menypunktenes egne farger.
+
 ## Farger
 - Lys funksjonsknapp: #eaf1ff
 - Funksjonsblå: #1d4ed8
