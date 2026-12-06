@@ -33,6 +33,10 @@ Hvis modalen har lagringsmulighet eller redigering, skal rotasjon tilbake til po
 ## Skjermtilpasning
 Portrett: én hovedoppgave, vertikal plass, gode klikkflater, lite scrolling, ingen avhengighet av hover. PC/landskap: full bredde, kompakte kontroller, tekst/kontroller til venstre og visualisering til høyre der det passer. Hover gir tilleggsinformasjon. Ikke bare nedskalert PC-visning.
 
+## Faglig oppslagsikon
+Åpen bok er felles ikon for regler, formler, tabeller og faglige oppslag. Plasseres umiddelbart til venstre for hovedmenyen når det er plass, med transparent bakgrunn, samme ikonfarge og 44 px klikkflate. Åpner en HDS-modal. Unngå dupliserte knapper.
+Ved første besøk i programmet vises en introduksjon etter 1 sekund: kort faglig betegnelse, eksempelvis «Potensregler» eller «Regler og tabeller», uten «Her finner du». Teksten ruller ut mot venstre fra bokikonet (600 ms), står i 3 sekunder og ruller tilbake (600 ms). Den kan dekke overskriften midlertidig uten å flytte elementer eller blokkere betjening. Respekter redusert bevegelse.
+
 ## Animasjoner
 Funksjonelle og rolige. Meny 450 ms, ukeendring diskret puls 450 ms, skole/privat 1200 ms. Introduksjoner normalt bare første gang, kort fremheving av redigeringsmuligheter. Ingen vedvarende blinking eller unødig forsinkelse. Respekter prefers-reduced-motion.
 
