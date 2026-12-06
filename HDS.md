@@ -39,6 +39,9 @@ Portrett: én hovedoppgave, vertikal plass, gode klikkflater, lite scrolling, in
 Åpen bok (book i hds-icons.js) er felles ikon for regler, formler, tabeller og faglige oppslag. Plasseres umiddelbart til venstre for hovedmenyen når det er plass, med transparent bakgrunn, samme ikonfarge og 44 px klikkflate. Åpner en HDS-modal. Unngå dupliserte knapper.
 Ved første besøk i programmet vises en introduksjon etter 1 sekund: kort faglig betegnelse, eksempelvis «Regelkort», «Formelark» eller «Tabeller», uten «Her finner du». Teksten ruller ut mot venstre fra bokikonet (600 ms), står i 3 sekunder og ruller tilbake (600 ms). Den kan dekke overskriften midlertidig uten å flytte elementer eller blokkere betjening. Respekter redusert bevegelse.
 
+### Visuelle regelkort
+Regelkort skal kombinere kort, presis tekst med en faglig relevant grafisk forklaring, for eksempel en figur, graf, tallinje, skisse eller visuelt regneeksempel. Illustrasjonen skal forklare faginnholdet, ikke bare dekorere. Bruk samsvarende farger og matematisk notasjon i tekst og figur. Tilpass forklaring og illustrasjon til aktuelt tema og nivå der det er relevant. Prioriter lesbarhet og nyttig skjermplass på telefon.
+
 ## Animasjoner
 Funksjonelle og rolige. Meny 450 ms, ukeendring diskret puls 450 ms, skole/privat 1200 ms. Introduksjoner normalt bare første gang, kort fremheving av redigeringsmuligheter. Ingen vedvarende blinking eller unødig forsinkelse. Respekter prefers-reduced-motion.
 
