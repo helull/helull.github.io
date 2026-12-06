@@ -24,6 +24,10 @@ Faglige visualiseringer og spill kan ha egne farger.
 ## Rotasjon
 Ved nødvendig landskap på telefon: «Snu telefonen!» med standard X. Åpne ønsket funksjon automatisk ved rotasjon uten nytt klikk. X avbryter ventende åpning. Gjelder blant annet prøveplan, vurderingstrykk og etablering/redigering av blokkfag.
 
+### Snuprinsippet – unntak for visningsmodaler på telefon
+Når en modal på telefon krever landskap og kun viser informasjon (inkludert filtre og navigasjon), uten mulighet for lagring eller redigering av data, kan lukkekrysset utelates for å frigjøre skjermplass. Rotasjon tilbake til portrett lukker da modalen automatisk og returnerer brukeren til forrige visning, uten ekstra melding. Dette gjelder ikke PC eller nettbrett. I timeplanprogrammet brukes unntaket for Vurderingstrykk og lærernes prøveplan; elevenes prøveplan beholder krysset.
+Hvis modalen har lagringsmulighet eller redigering, skal rotasjon tilbake til portrett IKKE lukke modalen. Behold innhold, ulagrede endringer og tilgang til handlingsknappene. Tilpass eller forminsk visningen ved behov. Rediger blokkfag i timeplanprogrammet er et eksempel på ønsket oppførsel og skal ikke endres som følge av denne regelen.
+
 ## Skjermtilpasning
 Portrett: én hovedoppgave, vertikal plass, gode klikkflater, lite scrolling, ingen avhengighet av hover. PC/landskap: full bredde, kompakte kontroller, tekst/kontroller til venstre og visualisering til høyre der det passer. Hover gir tilleggsinformasjon. Ikke bare nedskalert PC-visning.
 
