@@ -1,0 +1,51 @@
+# HDS 1.0 – Helges Design Standard
+Godkjent 6. desember 2026. Gjelder helgelull.no.
+
+## Prinsipper
+Intuitiv bruk, få klikk, visuell ro, relevant informasjon, rask oppstart og respons, maksimal nyttig skjermplass. Veiled uten å hindre. Bevar faglig funksjonalitet.
+
+## Ikoner og menyer
+Hovedmeny: to horisontale streker som blir X på 450 ms, samme knapp og posisjon. Animer bare når åpne/lukkeikon er på samme sted. Modal: statisk X øverst til høyre, 22 px, 2 px strek, transparent bakgrunn, mørk blå på lys og hvit på mørk. Normal klikkflate minst 44 × 44 px. Refresh: SVG viewBox 0 0 24 24, path M20 4v6h-6M20 10a8 8 0 1 0 .1 5, currentColor. Innstillinger: spaker, grønne ved aktiv lærerinnlogging. Blyant for redigering, studentlue med initialer for personlig lærervisning, pluss for nytt innhold, infoikon for forklaring. Kompakte quickmenyer, korte tekster, sjeldne funksjoner under spakene, ingen dupliserte knapper. Refresh inne i timeplanens quickmeny.
+
+## Farger
+- Lys funksjonsknapp: #eaf1ff
+- Funksjonsblå: #1d4ed8
+- Mørk blå: #172b44
+- Aktiv lærer, bekreftet og skolemodus: #27845d
+- Privatmodus: #315b96
+- Skolebakgrunn: #f2f2fa
+- Privatbakgrunn: #e4ebf0
+- Hvit: #ffffff
+Faglige visualiseringer og spill kan ha egne farger.
+
+## Modaler
+30 % bakgrunnsdemping, ingen sløring, ingen ekstra demping ved nestede modaler. Standard X. Erstatt JS-dialoger med HDS-modaler. Handlingsorienterte knapper som Registrer prøve, Fjern prøve og Lagre endring. Avbryt/X utfører ikke handlingen.
+
+## Rotasjon
+Ved nødvendig landskap på telefon: «Snu telefonen!» med standard X. Åpne ønsket funksjon automatisk ved rotasjon uten nytt klikk. X avbryter ventende åpning. Gjelder blant annet prøveplan, vurderingstrykk og etablering/redigering av blokkfag.
+
+## Skjermtilpasning
+Portrett: én hovedoppgave, vertikal plass, gode klikkflater, lite scrolling, ingen avhengighet av hover. PC/landskap: full bredde, kompakte kontroller, tekst/kontroller til venstre og visualisering til høyre der det passer. Hover gir tilleggsinformasjon. Ikke bare nedskalert PC-visning.
+
+## Animasjoner
+Funksjonelle og rolige. Meny 450 ms, ukeendring diskret puls 450 ms, skole/privat 1200 ms. Introduksjoner normalt bare første gang, kort fremheving av redigeringsmuligheter. Ingen vedvarende blinking eller unødig forsinkelse. Respekter prefers-reduced-motion.
+
+## Språk og brukerpsykologi
+Kort, konkret norsk. Forklar konsekvenser, vis at valg er lagret. Elever skal kunne bruke systemet uten aktiv lærerdeltakelse.
+Prøvebekreftelse: «Vil du endre prøveplanen til [fagnavn]?». Bruk ordinært fag, valgt blokkfag eller blokkens fulle navn. Ved kjent lærer, be eleven si ifra med dag og dato, også ved fjerning. Uten valgt blokkfag og med tilgjengelige valg: oppfordre til å sjekke faget, tilby Velg fag (åpner eksisterende velger) eller Registrer likevel. Uten tilgjengelige valg: forklar at registrering likevel er mulig. Ikke krev fagvalg ved fjerning.
+
+## Kontroll før publisering
+- [ ] Standardikoner, farger, knapper, meny og X.
+- [ ] Ingen unødvendige JS-dialoger.
+- [ ] Automatisk åpning ved rotasjon der relevant.
+- [ ] PC, telefon portrett og landskap testet (Chrome som referanse).
+- [ ] Ingen unødvendig scrolling.
+- [ ] Handlingsorientert språk.
+- [ ] Eksisterende funksjonalitet bevart.
+- [ ] Akseptabel oppstarts- og responstid.
+Rapporter faktiske tester, avvik og gjenstående tester.
+
+## Forvaltning
+HDS er standard, ikke tilvalg. Nye programmer følger HDS. Gamle oppgraderes gradvis ved vedlikehold. Begrunn avvik. Endringer i standarden krever Helges godkjenning og versjonering.
+HDS-kontroll: finn avvik. HDS-oppgradering: rett avvik uten faglige endringer. HDS-utvidelse: foreslå ny regel.
+Planlagte felleskomponenter: hds.css, hds-icons.js, hds-ui.js; innføres gradvis.
