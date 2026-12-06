@@ -64,3 +64,6 @@ Rapporter faktiske tester, avvik og gjenstående tester.
 HDS er standard, ikke tilvalg. Nye programmer følger HDS. Gamle oppgraderes gradvis ved vedlikehold. Begrunn avvik. Endringer i standarden krever Helges godkjenning og versjonering.
 HDS-kontroll: finn avvik. HDS-oppgradering: rett avvik uten faglige endringer. HDS-utvidelse: foreslå ny regel.
 Felleskomponenter: hds.css, hds-icons.js, hds-ui.js; innføres gradvis.
+
+### Reversibel hovedmenyanimasjon
+Overgangen mellom to vannrette streker og kryss skal animeres begge veier over 450 ms, med samme sentrum. Menyknappen skal ikke flyttes eller erstattes før lukkeanimasjonen er ferdig. Ved redusert bevegelse kan overgangen være umiddelbar. Vanlige modalkryss omfattes ikke.
