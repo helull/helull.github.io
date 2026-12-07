@@ -73,3 +73,6 @@ Regelkort skal prioritere korte, konkrete, gjennomregnede eksempler med relevant
 
 ### Luft over overskriftsfeltet
 På PC og telefon skal det være 8 px luft mellom toppen av visningsområdet og det blå overskriftsfeltet. Utskriftsvisning er unntatt.
+
+### Felles overskriftsmarg – Rentelaboratoriet som referanse
+Hovedoverskriftsfeltet skal ligge 8 CSS-piksler fra visningsområdets topp og begge sidekanter, på PC og telefon. Overskriftsteksten starter 16 px innenfor feltets venstre kant. Ingen ekstra marg fra omkringliggende beholdere. Bevar plass til meny og regelkort. Utskrift og fullskjermspill er unntatt. Bruk felles HDS-regel for hovedoverskriften; lokale innholdsmarger kan variere.
