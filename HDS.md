@@ -76,3 +76,6 @@ På PC og telefon skal det være 8 px luft mellom toppen av visningsområdet og 
 
 ### Felles overskriftsmarg – Rentelaboratoriet som referanse
 Hovedoverskriftsfeltet skal ligge 8 CSS-piksler fra visningsområdets topp og begge sidekanter, på PC og telefon. Overskriftsteksten starter 16 px innenfor feltets venstre kant. Ingen ekstra marg fra omkringliggende beholdere. Bevar plass til meny og regelkort. Utskrift og fullskjermspill er unntatt. Bruk felles HDS-regel for hovedoverskriften; lokale innholdsmarger kan variere.
+
+### Matematisk notasjon – rette linjer
+Bruk norsk standardnotasjon f(x) = ax + b (eventuelt y = ax + b eller g(x) = ax + b). a er stigningstallet og b er konstantleddet. Bruk samme bokstaver i forklaringer, glidere, figurer, regelkort og oppgaver. Unngå mx + k og mx + b som standardnotasjon.
