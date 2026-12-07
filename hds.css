@@ -17,3 +17,6 @@
 @keyframes hds-pulse{50%{transform:scale(1.1)}}@keyframes hds-intro{50%{background-color:rgba(255,255,255,.35)}}
 @media(orientation:portrait) and (max-width:700px){.hds-split{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.hds-menu-toggle::before,.hds-menu-toggle::after{transition:none}.hds-pulse,.hds-intro{animation:none}}
+
+:root{--hds-header-inset:8px;--hds-header-text-inset:16px}
+@media screen{.hds-page-header{box-sizing:border-box!important;margin-top:0!important;margin-left:calc(50% - 50vw + var(--hds-header-inset))!important;margin-right:calc(50% - 50vw + var(--hds-header-inset))!important;width:calc(100vw - 2 * var(--hds-header-inset))!important;max-width:none!important;padding-left:var(--hds-header-text-inset)!important}}
