@@ -38,4 +38,5 @@ export function ruleCardButton(button){
   requestAnimationFrame(()=>{button.classList.add('hds-rule-intro');setTimeout(()=>button.classList.remove('hds-rule-intro'),2300)});
  }
  button.addEventListener('click',()=>button.classList.remove('hds-rule-intro'));
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)button.classList.add('hds-rule-compact');else setTimeout(()=>button.classList.add('hds-rule-compact'),2950);
 }
